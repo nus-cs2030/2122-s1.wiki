@@ -20,37 +20,37 @@ There are 3 parts of the Peer Learning Component, which takes up a certain perce
 
 They are:
 
-- 🗨️ Discussions done on our Github Forum 
+- 🗨️ Discussions done on our Github Forum
 - 📖 Contribution to Github Wikis
 
 </details>
 
 ## Setting Up For CS2030
 
-Do follow these steps in the following order 
+Do follow these steps in the following order
 
-### For Windows Users: 
+### For Windows Users:
 
-1. [Setting Up Unix](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Unix-For-Windows)
+1. [Setting Up Unix](https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Unix-For-Windows)
 
-2. [Setting Up Java](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Java)
+2. [Setting Up Java](https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Java)
 
-3. [Setting Up Checkstyle for Files](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Checkstyle)
+3. [Setting Up Checkstyle for Files](https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Checkstyle)
 
-You can set up Vim on in your Ubuntu environment. Else, you can install it locally by following [this guide](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Vim)
+You can set up Vim on in your Ubuntu environment. Else, you can install it locally by following [this guide](https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Vim)
 
-### For Mac Users: 
+### For Mac Users:
 
-1. [Setting Up Unix](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Unix-For-Mac)
+1. [Setting Up Unix](https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Unix-For-Mac)
 
-2. [Setting Up Java](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Java)
+2. [Setting Up Java](https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Java)
 
-3. [Setting Up Checkstyle for Files](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Checkstyle)
+3. [Setting Up Checkstyle for Files](https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Checkstyle)
 
-**NOTE:** It is not necessary to download MacVim unless you require a Graphical User Interface (GUI). If you wish to do so, you can follow this guide [here](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-MacVim)
+**NOTE:** It is not necessary to download MacVim unless you require a Graphical User Interface (GUI). If you wish to do so, you can follow this guide [here](https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-MacVim)
 
 ## Miscellaneous Guides
 
-To be able to access your lab nodes from home, you can follow this guide [here](https://github.com/nus-cs2030/2021-s2/wiki/Setting-Up-Sunfire) to be able to set up as such. 
+To be able to access your lab nodes from home, you can follow this guide [here](https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Sunfire) to be able to set up as such.
 
 Thank you and have a nice day!
