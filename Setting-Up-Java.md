@@ -23,5 +23,5 @@ sudo apt install ./openlogic-openjdk-11.0.8+10-linux-x64-deb.deb
 
 ```
 brew tap AdoptOpenJDK/openjdk
-brew cask install adoptopenjdk11
+brew install --cask adoptopenjdk11
 ```
