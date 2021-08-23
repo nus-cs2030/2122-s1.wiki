@@ -14,22 +14,22 @@ To save time/effort accessing the PE nodes, you can create a config file to stor
 
 Indentation is _not required_, but it is recommended for readability.
 ```
-Host sunfire
-	Hostname sunfire.comp.nus.edu.sg
+Host stu
+	Hostname stu.comp.nus.edu.sg
 	User XXXX (Your UNIX username)
 
 Host cs2030plab
 	Hostname peXXX (Your account slip Hostname)
 	User plabXXXX (Your account slip UserID)
-	ProxyJump sunfire
+	ProxyJump stu
 ```
 3. Once done, save and quit. 
 
 ## Usage
-From your terminal, type either `ssh sunfire` or `ssh cs2030plab`. 
+From your terminal, type either `ssh stu` or `ssh cs2030plab`. 
 
-```ssh sunfire``` will connect you to the Sunfire Server. Enter your unix password to continue.
+```ssh stu``` will connect you to the Stu Server. Enter your unix password to continue.
 
-```ssh cs2030plab``` will connect you to Sunfire, then the PE Nodes. Enter your unix password, then your plab password.
+```ssh cs2030plab``` will connect you to Stu, then the PE Nodes. Enter your unix password, then your plab password.
 
 To disconnect, type `exit`. **DO NOT** close your terminal without exiting from the remote server.
