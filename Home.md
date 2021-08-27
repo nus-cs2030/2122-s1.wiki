@@ -51,6 +51,6 @@ You can set up Vim on in your Ubuntu environment. Else, you can install it local
 
 ## Miscellaneous Guides
 
-To be able to access your lab nodes from home, you can follow this guide [here](https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Sunfire) to be able to set up as such.
+To be able to access your lab nodes from home, you can follow this guide [here](https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Stu) to be able to set up as such.
 
 Thank you and have a nice day!
