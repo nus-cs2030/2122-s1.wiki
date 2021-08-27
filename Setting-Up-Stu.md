@@ -11,8 +11,8 @@ From this tutorial, you should be able to access the PE nodes via Stu via SSH.
 
 2. Once you have an SoC UNIX Account, you will need to enable access to the SoC Compute Cluster [here](https://mysoc.nus.edu.sg/~myacct/services.cgi)
 
-3. Should you need to reset the password of your SoC UNIX Account, you can do it [here]
-(https://mysoc.nus.edu.sg/~myacct/resetpass.cgi)
+3. Should you need to reset the password of your SoC UNIX Account, you can do it [here](https://mysoc.nus.edu.sg/~myacct/resetpass.cgi)
+
 
 4. You will then need an `ssh` client. For Windows Users, you should have set up Windows Subsystem for Linux. You can find the link [here](https://nus-cs2030.github.io/1920-s2/contents/guides/settingUpLabEnv.html)
 
