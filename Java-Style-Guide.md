@@ -133,8 +133,12 @@ Many major companies enforce coding styles, and some have published them.  For C
 	```
 	is ok.
 
-!!! note "80 vs 100"
-    While we prefer lines to be limited to 80, we are OK if the length is up to 100.  Any longer, however, will be frowned upon.
+
+`note`
+       
+       "80 vs 100"
+       While we prefer lines to be limited to 80, we are OK if the length is up to 100.  Any longer, however, will be frowned upon.
+
 
 10. There should be a blank line between constructors, methods, nested classes and static initializers.  Blank lines can be used between fields to create logical groupings.
 
@@ -153,12 +157,12 @@ Many major companies enforce coding styles, and some have published them.  For C
 	is bad.
 
 	```Java
-	if (x == 0) { 
-	    x++; // to make sure x is at least one.
-	    for (i = 0; i < x; i++) {
+        if (x == 0) { 
+            x++; // to make sure x is at least one.
+            for (i = 0; i < x; i++) {
                 x += i;
-	    }
-	}
+            }
+        }
 	```
 
 	is good.
