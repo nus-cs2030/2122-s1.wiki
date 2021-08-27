@@ -48,7 +48,7 @@ Many major companies enforce coding styles, and some have published them.  For C
 	Example:
 	```Java
 	   if (x == 0) {
-		 x++;
+	       x++;
 	   } 
 	```
 
@@ -56,14 +56,15 @@ Many major companies enforce coding styles, and some have published them.  For C
 
 
 	```Java
-	   if (x == 0) { x++; }
-	   if (x == 0) 
-	   {
-               x++;
-	   }
-	   if (x == 0) 
-	   {
-               x++; }
+        if (x == 0) { x++; }
+        if (x == 0) 
+        {
+            x++;
+        }
+        if (x == 0) 
+        {
+            x++; }
+
 	```
 
 	are not good.
