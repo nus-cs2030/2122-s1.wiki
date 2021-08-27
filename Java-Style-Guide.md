@@ -68,15 +68,16 @@ Many major companies enforce coding styles, and some have published them.  For C
 
 	are not good.
 
-7. Block indentation is exactly two spaces.
+7. Block indentation is exactly four spaces.
 
 	```Java
-	if (x == 0) { 
-	  x++;
-	  for (i = 0; i < x; i++) {
-		x += i;
-	  }
-	}
+        if (x == 0) { 
+            x++;
+            for (i = 0; i < x; i++) {
+                x += i;
+            }
+        }
+
 	```
 
 	For `vim` users, in `~/.vimrc`, add the following:
