@@ -59,11 +59,11 @@ Many major companies enforce coding styles, and some have published them.  For C
 	   if (x == 0) { x++; }
 	   if (x == 0) 
 	   {
-		 x++;
+               x++;
 	   }
 	   if (x == 0) 
 	   {
-		 x++; }
+               x++; }
 	```
 
 	are not good.
@@ -140,22 +140,23 @@ Many major companies enforce coding styles, and some have published them.  For C
 11. White space should separate Java keywords from parenthesis and braces, and be added on both sides of binary operators (`+`, `-`, `/`, etc) as well as `:` in enhanced for.  A space should also appear before and after `//` comments
 
 	```Java
-	if(x==0){ 
-	  x++;//to make sure x is at least one.
-	  for(i=0;i<x;i++){
-		x+=i;
-	  }
-	}
+        if(x==0){ 
+            x++;//to make sure x is at least one.
+            for(i=0;i<x;i++){
+                x+=i;
+            }
+        }
+
 	```
 
 	is bad.
 
 	```Java
 	if (x == 0) { 
-	  x++; // to make sure x is at least one.
-	  for (i = 0; i < x; i++) {
-		x += i;
-	  }
+	    x++; // to make sure x is at least one.
+	    for (i = 0; i < x; i++) {
+                x += i;
+	    }
 	}
 	```
 
@@ -196,10 +197,11 @@ Many major companies enforce coding styles, and some have published them.  For C
 15. One annotation per line.  Always use `@Override`.
 
 	```Java
-	@Override
-	public boolean equals(Object o) {
-	  :
-	}
+        @Override
+        public boolean equals(Object o) {
+            // details omitted.
+        }
+
 	```
 
 16. Indent comments at the same level as the surrounding code.  For multiple comments, align `*` with the previous line.
