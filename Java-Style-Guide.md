@@ -8,12 +8,11 @@ If everyone on the team follows the same style, the intend of the programmer can
 
 `QUOTE`
                      
-    "It is not merely a matter of aesthetics that programs should be written 
-     in a particular style. Rather there is a psychological basis for  writing programs in a conventional manner: 
-     programmers have strong expectations that other programmers will follow these discourse rules. If the rules are violated, 
-     then the utility afforded by the expectations that programmers have built up over time is effectively nullified. The results 
-     from the experiments with novice and advanced student programmers and with professional programmers described in 
-     this paper provide clear support for these claims."
+    "It is not merely a matter of aesthetics that programs should be written in a particular style. Rather there is a psychological basis for
+     writing programs in a conventional manner: programmers have strong expectations that other programmers will follow these discourse rules.
+     If the rules are violated, then the utility afforded by the expectations that programmers have built up over time is effectively nullified. 
+     The results from the experiments with novice and advanced student programmers and with professional programmers described in this paper    
+     provide clear support for these claims."
          
      Elliot Soloway and Kate Ehrlich. "Empirical studies of programming knowledge." IEEE Transactions on Software Engineering 5 (1984): 595-609.
 
@@ -133,11 +132,10 @@ Many major companies enforce coding styles, and some have published them.  For C
 	```
 	is ok.
 
-
 `note`
        
-       "80 vs 100"
-       While we prefer lines to be limited to 80, we are OK if the length is up to 100.  Any longer, however, will be frowned upon.
+    "80 vs 100"
+     While we prefer lines to be limited to 80, we are OK if the length is up to 100.  Any longer, however, will be frowned upon.
 
 
 10. There should be a blank line between constructors, methods, nested classes and static initializers.  Blank lines can be used between fields to create logical groupings.
