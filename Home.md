@@ -50,8 +50,8 @@ You can set up Vim on in your Ubuntu environment. Else, you can install it local
 **NOTE:** It is not necessary to download MacVim unless you require a Graphical User Interface (GUI). If you wish to do so, you can follow this guide [here](https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-MacVim)
 
 ## Miscellaneous Guides
-[Java Style Guide](https://github.com/nus-cs2030/2122-s1/wiki/Java-Style-Guide)
-[Copying Files From PE Lab Server](https://github.com/nus-cs2030/2122-s1/wiki/Copying-Files-From-PE-Lab-Server)
+- [Java Style Guide](https://github.com/nus-cs2030/2122-s1/wiki/Java-Style-Guide)
+- [Copying Files From PE Lab Server](https://github.com/nus-cs2030/2122-s1/wiki/Copying-Files-From-PE-Lab-Server)
 
 To be able to access your lab nodes from home, you can follow this guide [here](https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Stu) to be able to set up as such.
 
