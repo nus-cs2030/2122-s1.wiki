@@ -13,6 +13,6 @@ To easily copy your files from the PE lab server to your computer at the end of 
 * You are using Windows
 * You used Command Prompt (cmd) or PowerShell to ssh into the PE lab server
 
-### Notes
+## Notes
 * Contributions are welcomed, especially in the Mac section.
 * UNIX & Mac users may attempt to adapt this method for their respective OS, since the logic should be similar.
