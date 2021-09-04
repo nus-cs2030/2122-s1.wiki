@@ -2,7 +2,7 @@
 
 We will be mainly using jdk-11 for CS2030!
 
-## Steps (WSL)  
+## Steps (WSL/Ubuntu)  
 
 
 1. Run the following command to download the following package 
