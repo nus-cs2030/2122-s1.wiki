@@ -6,7 +6,7 @@ To easily copy your files from the PE lab server to your computer at the end of 
 1. Hold `Shift` key and right-click, then select `Open PowerShell window here`
 1. (You may alternatively open `cmd` then `cd` to the desired directory)
 1. Type `scp plabxxxx@pexxx:* .` (please fill in the xxx according to your account slip) and press `Enter`
-1. When prompted, enter your password for your PE Lab server (refer account slip again)
+1. When prompted, enter your password for your PE Lab server (refer to account slip again)
 1. Done! All files are copied form PE Lab server to your computer
 
 #### Assumptions
