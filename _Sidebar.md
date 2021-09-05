@@ -1,0 +1,35 @@
+# Sidebar
+
+<strong> <a href="https://github.com/nus-cs2030/2122-s1/wiki/">Home</a></strong>
+
+<details>
+<summary><strong>Guides</strong> </summary>
+
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Checkstyle"> Setting Up Checkstyle </a> <br />
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Java"> Setting Up Java </a> <br />
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-MacVim"> Setting Up MacVim </a> <br />
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Stu"> Setting Up Stu </a> <br />
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Unix-For-Mac"> Setting Up Unix For Mac </a> <br />
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Unix-For-Windows"> Setting Up Unix For Windows </a> <br />
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Vim"> Setting Up Vim </a> <br /> 
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/SSH-Config"> Setting up SSH Config </a> <br />
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/SSH-Without-Password"> SSH Without Password </a> <br />
+
+</details>
+
+<details>
+<summary><strong>CS2030 Contents</a></strong> </summary>
+Stay tuned! 😃
+</details>
+
+<details>
+<summary><strong>Useful Links</strong> </summary>
+
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Java-Style-Guide">CS2030 Java Style Guide</a><br/>
+<a href="https://www.comp.nus.edu.sg/~cs2030/javadoc/"  target="_blank">CS2030 Javadoc Specification</a><br/>
+<a href="https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html"  target="_blank">JDK 11 Download Link</a><br/>
+<a href="https://docs.oracle.com/en/java/javase/11/docs/api/index.html" target="_blank">JDK 11 API Docs</a><br/>
+<a href="https://codecrunch.comp.nus.edu.sg/"  target="_blank">Codecrunch</a><br/>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Copying-Files-From-PE-Lab-Server">Copying Files From PE Lab Server</a><br/>
+
+</details>
