@@ -3,6 +3,13 @@
 <strong> <a href="https://github.com/nus-cs2030/2122-s1/wiki/">Home</a></strong>
 
 <details>
+<summary><strong>Peer Learning</strong> </summary>
+
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Wiki-Contributions"> Wiki Contributions </a> <br />
+
+</details>
+
+<details>
 <summary><strong>Guides</strong> </summary>
 
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Checkstyle"> Setting Up Checkstyle </a> <br />
