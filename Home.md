@@ -21,7 +21,7 @@ There are 3 parts of the Peer Learning Component, which takes up a certain perce
 They are:
 
 - 🗨️ Discussions done on our Github Forum
-- 📖 Contribution to Github Wikis
+- 📖 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Wiki-Contributions">Contribution to Github Wikis</a>
 
 </details>
 
