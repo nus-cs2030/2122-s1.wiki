@@ -25,7 +25,7 @@
 </details>
 
 <details>
-<summary><strong>CS2030 Contents</a></strong> </summary>
+<summary><strong><a href="https://github.com/nus-cs2030/2122-s1/wiki/CS2030-Contents">CS2030 Contents</a></strong> </summary>
 Stay tuned! 😃
 </details>
 
