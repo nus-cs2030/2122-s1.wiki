@@ -21,6 +21,7 @@
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Setting-Up-Vim"> Setting Up Vim </a> <br /> 
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/SSH-Config"> Setting up SSH Config </a> <br />
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/SSH-Without-Password"> SSH Without Password </a> <br />
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Copying-Files-From-PE-Nodes">Copying Files From PE Nodes</a><br/>
 
 </details>
 
@@ -37,6 +38,5 @@ Stay tuned! 😃
 <a href="https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html"  target="_blank">JDK 11 Download Link</a><br/>
 <a href="https://docs.oracle.com/en/java/javase/11/docs/api/index.html" target="_blank">JDK 11 API Docs</a><br/>
 <a href="https://codecrunch.comp.nus.edu.sg/"  target="_blank">Codecrunch</a><br/>
-<a href="https://github.com/nus-cs2030/2122-s1/wiki/Copying-Files-From-PE-Nodes">Copying Files From PE Nodes</a><br/>
 
 </details>
