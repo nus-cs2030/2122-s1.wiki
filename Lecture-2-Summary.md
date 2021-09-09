@@ -2,6 +2,21 @@
 - **is-a** relationship
 - The use of `super(...)` to access the parent's constructor
 - `super.method()` or `super.attribute` to access the parent's method and attribute accordingly
+- Example Code
+```java
+class Parent {
+    Parent(...) { ... }
+    void foo(...) { ... }
+    // some other methods
+}
+
+class Child extends Parent {
+    Child(...) {
+        super(...) // Must be the first statement of the constructor if needed
+        // somethingelse()?
+    }
+}
+```
 
 ## `private` vs `protected`
 Think of it as treating something like your private bedroom where only you can get in VS your family room where... your whole family can access!
