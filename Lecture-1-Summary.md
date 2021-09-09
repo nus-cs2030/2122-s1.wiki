@@ -26,7 +26,18 @@
 
 ## Bottom-up testing to avoid cyclic dependencies
 Avoid two classes requiring each other to be tested.
-### Hard dependencies
-> Instance field/variable references.
-### Soft dependencies
-> Method references.
+- Hard dependencies: Instance field/variable references.
+- Soft dependencies: Method references.
+
+# Java Memory Model
+## Stack
+- LIFO for storing method call records
+
+## Heap
+- Storing all the `new` invocations
+- *Garbage collection*
+
+## Non-heap
+- Metascape, to be discussed later
+
+Illustrations can be found in the lecture slides.
