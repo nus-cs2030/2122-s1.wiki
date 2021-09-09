@@ -28,7 +28,8 @@
 <details>
 <summary><strong><a href="https://github.com/nus-cs2030/2122-s1/wiki/CS2030-Contents">CS2030 Contents</a></strong> </summary>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Lecture-1-Summary">Lecture 1 Summary</a><br/>
-<a href="https://github.com/nus-cs2030/2122-s1/wiki/Lecture-2-Summary">Lecture 2 Summary</a>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Lecture-2-Summary">Lecture 2 Summary</a><br/>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/SOLID-Principles">SOLID Principles</a>
 </details>
 
 <details>
