@@ -10,4 +10,22 @@ For example.
 ```java
 Circle c = new FilledCircle(1.0, Color.BLUE);
 ```
-Compile-time type of `c` is `Circle` and the runtime type is `FilledCircle`.
+Compile-time type of `c` is `Circle` and the runtime type is `FilledCircle`.<br/>
+Remember that in `Circle.java`, we have these methods:
+- `Circle(double radius)`, the constructor
+- `double getArea()`
+- `double getPerimeter()`
+- `public String toString()`
+
+While in `FilledCircle.java`, we have these:
+- `FilledCircle(double radius, Color color)`, the constructor
+- `FilledCircle fillColor(Color color)`
+- `@Override public String toString()`, **an overriding method**!
+
+> Imagine you are in a room of doors with different materials and colors. Different method name means different material.
+
+Therefore, since the compile-time type of `c` is `Circle`, we can only call the methods inside `Circle.java`. 
+> Compile-time type selects which door materials you can have access into.
+
+However, since the runtime type of `c` is `FilledCircle`, the actual method called for `toString` is the overriden method!
+> For each door material, there may be many doors, and runtime type will decide which color is the correct one.
