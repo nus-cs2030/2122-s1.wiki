@@ -12,6 +12,7 @@
 
 <details>
 <summary><strong>Lecture 3 </strong> </summary>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Compile-Time-Type-VS-Runtime-Type">Compile Time Type VS Runtime Type</a>
 </details>
 
 <details>
