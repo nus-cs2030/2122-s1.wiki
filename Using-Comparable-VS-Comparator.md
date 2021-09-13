@@ -48,7 +48,7 @@ class Orange implements Comparable<Orange> {
 }
 
 // Example run
-orangesList.sort();
+orangesList.sort(null);
 ```
 
 ## Using Comparator
