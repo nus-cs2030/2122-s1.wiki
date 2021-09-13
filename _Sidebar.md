@@ -30,7 +30,8 @@
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Lecture-1-Summary">Lecture 1 Summary</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Lecture-2-Summary">Lecture 2 Summary</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Compile-Time-Type-VS-Runtime-Type">Compile Time Type VS Runtime Type</a><br/>
-<a href="https://github.com/nus-cs2030/2122-s1/wiki/SOLID-Principles">SOLID Principles</a>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/SOLID-Principles">SOLID Principles</a><br/>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Using-Comparable-VS-Comparator">Comparable VS Comparator</a>
 </details>
 
 <details>
