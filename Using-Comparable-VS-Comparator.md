@@ -2,8 +2,9 @@
 Sort an Orange object based on its sourness-cuteness ratio.
 ```java
 class Orange {
-    private double cuteness;
-    private double sourness;
+    // non-private for the sake of example
+    double cuteness;
+    double sourness;
 
     Orange(double sourness, double cuteness) {
         this.sourness = sourness;
@@ -20,8 +21,9 @@ class Orange {
 Modify the Orange class to make it comparable.
 ```java
 class Orange implements Comparable<Orange> {
-    private double cuteness;
-    private double sourness;
+    // non-private for the sake of example
+    double cuteness;
+    double sourness;
 
     Orange(double sourness, double cuteness) {
         this.sourness = sourness;
