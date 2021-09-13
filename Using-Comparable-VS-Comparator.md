@@ -54,7 +54,7 @@ Use the original Orange class, but implement a new comparator class instead.
 ```java
 class OrangeComparator implements Comparator<Orange> {
     public int compare(Orange o1, Orange o2) {
-        return o1.sourness / o1.cuteness - o2.sourness / o2.cuteness;
+        return (int) (o1.sourness / o1.cuteness - o2.sourness / o2.cuteness);
     }
 }
 
