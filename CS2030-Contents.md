@@ -19,3 +19,8 @@
 <summary><strong>Lecture 4 </strong> </summary>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/SOLID-Principles">SOLID Principles</a>
 </details>
+
+<details>
+<summary><strong>Lecture 5 </strong> </summary>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Using-Comparable-VS-Comparator">Comparable VS Comparator</a>
+</details>
