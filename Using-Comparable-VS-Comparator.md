@@ -54,6 +54,8 @@ orangesList.sort(null);
 ## Using Comparator
 Use the original Orange class, but implement a new comparator class instead.
 ```java
+import java.util.Comparator;
+
 class OrangeComparator implements Comparator<Orange> {
     public int compare(Orange o1, Orange o2) {
         return (int) (o1.sourness / o1.cuteness - o2.sourness / o2.cuteness);
