@@ -1,3 +1,17 @@
+## What's the Difference Between Comparable and Comparator?
+**Comparable Interface**
+
+
+The comparable interface **compares elements based on a single elements**. This means that we need to override the **compareTo** method within the class
+that is implementing the comparable interface. We usually use comparable when we only want to sort something based on one attribute. For example, I only want to sort oranges based on sourness so I use comparable.
+
+**Comparator Interface**
+
+
+The comparator interface can **compares elements based on multiple elements**. We do not need to implement the Comparable interface in the class that is using the comparator. Instead, its best to create a separate class that implements the comparable interface and overrides the method **compare**. We usually use the comparator interface when we want to sort something based on many attributes or more than one condition.  For example, I need to output two sorted lists of oranges, one sorted according to sourness the other according to cuteness. In this case, I need 2 comparators.
+
+
+
 ## Prompt
 Sort an Orange object based on its sourness-cuteness ratio.
 ```java
