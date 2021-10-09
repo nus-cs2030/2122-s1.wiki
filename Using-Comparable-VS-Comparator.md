@@ -85,3 +85,20 @@ orangesList.sort(new OrangeComparator());
 List<Orange> orangesList = new ArrayList<Orange>(Arrays.asList(
     new Orange(7, 5), new Orange(6, 2), new Orange(-1, 2.5), new Orange(7, 4)));
 ```
+
+## Using HashMaps and Comparators
+Lets say you have an abstract class called "Fruit" an it has many subclasses like "Orange", "Durian", "Watermelon" etc. If you have many subclasses and want to rank each of them accordingly when sorting, you can use a HashMap to do so! For example, "Durian" is the king of fruits, so its always at the top of the stack, followed by "Oranges" second, "Watermelons" third etc.
+
+```java
+class FruitComparator implements Comparator<Fruit> {
+    public int compare(Fruit fruit1, Fruit fruit2) {
+        Map<String, Integer> rankings = new HashMap<>();
+        rankings.put("Durian", 1);
+        rankings.put("Oranges", 2);
+        rankings.put("Watermelons", 3);
+        Integer fruit1Rank = rankings.get(fruit1.name);
+        Integer fruit2Rank = rankings.get(fruit2.name);
+        return fruit1Rank.compareTo(fruit2Rank);
+    }
+}
+```
