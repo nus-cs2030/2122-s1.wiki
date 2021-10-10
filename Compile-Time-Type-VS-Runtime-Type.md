@@ -5,8 +5,9 @@
 | Restricts methods that can be called upon declaration/compilation  | Actual methods to invoke are determined during runtime    |
 | Method overloading                                                 | Method overriding                                         |
 | Static/early binding                                               | Dynamic/late binding                                      |
+| Return type of function                                            | Actual type of object returned from function              |
 
-For example.
+For example:
 ```java
 Circle c = new FilledCircle(1.0, Color.BLUE);
 ```
@@ -29,3 +30,15 @@ Therefore, since the compile-time type of `c` is `Circle`, we can only call the 
 
 However, since the runtime type of `c` is `FilledCircle`, the actual method called for `toString` is the overriden method!
 > For each door material, there may be many doors, and runtime type will decide which color is the correct one.
+
+Also, in PA1, we had to lock a question
+```java
+public Markable lock() { // returns Markable
+    return this; // of type MCQ/TFQ/FillInBlank
+}
+```
+This would allow:
+- `Question::lock().mark()` to work
+- `Question::mark()` to fail
+- `Question::answer()` to work
+- `Question::lock().answer()` to fail
