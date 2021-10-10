@@ -18,6 +18,7 @@
 <details>
 <summary><strong>Lecture 4 </strong> </summary>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/SOLID-Principles">SOLID Principles</a>
+<br>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Class-VS-Abstract-Class-VS-Interface">Class VS Abstract Class VS Interface</a>
 </details>
 
