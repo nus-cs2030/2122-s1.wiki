@@ -32,7 +32,7 @@
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Compile-Time-Type-VS-Runtime-Type">Compile Time Type VS Runtime Type</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/SOLID-Principles">SOLID Principles</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Class-VS-Abstract-Class-VS-Interface">Class VS Abstract Class VS Interface</a><br/>
-<a href="https://github.com/nus-cs2030/2122-s1/wiki/Using-Comparable-VS-Comparator">Comparable VS Comparator</a>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Using-Comparable-VS-Comparator">Comparable VS Comparator</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Generic-Types--T-">Generic Types T</a><br/>
 </details>
 
