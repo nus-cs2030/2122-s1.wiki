@@ -31,6 +31,7 @@ public <U> Optional<U> map(Function<? super T, ? extends U> mapper) {
         return empty();
     } else {
         return Optional.ofNullable(mapper.apply(value)); // .ofNullable means that the Optional can have null values inside of it
+                                                         // Note: this means that the program will silently continue working incorrectly and not throw a NullPointerException
     }
 }
 
