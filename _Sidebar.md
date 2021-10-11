@@ -22,6 +22,7 @@
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/SSH-Config"> Setting up SSH Config </a> <br />
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/SSH-Without-Password"> SSH Without Password </a> <br />
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Copying-Files-From-PE-Nodes">Copying Files From PE Nodes</a><br/>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Using-tmux">Using tmux</a><br/>
 
 </details>
 
