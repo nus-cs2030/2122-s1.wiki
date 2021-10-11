@@ -20,4 +20,4 @@ jshell> Stream.of(10, 100, 1000).
 
 ## - Use ```sequential()``` to switch off parallel operation
 
-###### Also here's also the [link](youtu.be/llqWTJGUFeE) the class mentioned to better learn streams
+###### Also here's also the [link](https://youtu.be/llqWTJGUFeE) the class mentioned to better learn streams
