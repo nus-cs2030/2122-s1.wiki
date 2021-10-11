@@ -11,6 +11,14 @@ that is implementing the comparable interface. We usually use comparable when we
 The comparator interface can **compares elements based on multiple elements**. We do not need to implement the Comparable interface in the class that is using the comparator. Instead, its best to create a separate class that implements the comparable interface and overrides the method **compare**. We usually use the comparator interface when we want to sort something based on many attributes or more than one condition.  For example, I need to output two sorted lists of oranges, one sorted according to sourness the other according to cuteness. In this case, I need 2 comparators.
 
 
+| Comparable                                                                         | Comparator                                                                                     |
+|------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
+| Comparable provides a single sorting sequence.                                     | The Comparator provides multiple sorting sequences.                                            |
+| Comparable affects the original class, i.e., the actual class is modified.         | Comparator doesn't affect the original class, i.e., the actual class is not modified.          |
+| Comparable provides compareTo() method to sort elements.                           | Comparator provides compare() method to sort elements.                                         |
+| Comparable is present in java.lang package.                                        | A Comparator is present in the java.util package.                                              |
+| We can sort the list elements of Comparable type by Collections.sort(List) method. | We can sort the list elements of Comparator type by Collections.sort(List, Comparator) method. |
+
 
 ## Prompt
 Sort an Orange object based on its sourness-cuteness ratio.
