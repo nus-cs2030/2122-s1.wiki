@@ -32,3 +32,8 @@
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Generic-Types--T-">Generic Types T</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/HashMap">HashMap</a><br/>
 </details>
+
+<details>
+<summary><strong>Lecture 8 </strong> </summary>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Optional">Optional</a>
+</details>
