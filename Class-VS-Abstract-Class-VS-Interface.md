@@ -1,11 +1,11 @@
 # Summary on Class VS Abstract Class VS Interface
 ## Defining them in Java
-```
+```java
 interface ThreeDShape {
     int getVolume();
 }
 ```
-```
+```java
 // remember to define different classes/interfaces/abstract classes in different .java files
 abstract class ColouredRect {
     private final String colour;
@@ -31,7 +31,7 @@ abstract class ColouredRect {
     }
 }
 ```
-```
+```java
 class ColouredCuboid extends ColouredRect implements ThreeDShape {
     private final String name;
     private final int depth;
@@ -62,7 +62,7 @@ class ColouredCuboid extends ColouredRect implements ThreeDShape {
     }
 }
 ```
-```
+```java
 class ColouredSquare extends ColouredRect {
     ColouredSquare(String colour, int height, int width) {
         super(colour, height, width);
