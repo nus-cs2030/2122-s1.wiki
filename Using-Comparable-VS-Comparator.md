@@ -8,7 +8,7 @@ that is implementing the comparable interface. We usually use comparable when we
 **Comparator Interface**
 
 
-The comparator interface can **compares elements based on multiple elements**. We do not need to implement the Comparable interface in the class that is using the comparator. Instead, its best to create a separate class that implements the comparable interface and overrides the method **compare**. We usually use the comparator interface when we want to sort something based on many attributes or more than one condition.  For example, I need to output two sorted lists of oranges, one sorted according to sourness the other according to cuteness. In this case, I need 2 comparators.
+The comparator interface can **compares elements based on multiple elements**. We do not need to implement the Comparable interface in the class that is using the comparator. Instead, its best to create a separate class that implements the comparable interface and overrides the method **compare**. We usually use the comparator interface when we want to sort something based on many attributes or more than one condition.  For example, I need to output two sorted lists of oranges, one sorted according to sourness the other according to cuteness. In this case, I need 2 comparators as a single compareTo method is not enough (and I can't have more than 2 compareTo methods)
 
 
 | Comparable                                                                         | Comparator                                                                                     |
