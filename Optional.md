@@ -43,3 +43,32 @@ public <U> Optional<U> flatMap(Function<? super T, Optional<U>> mapper) { // fun
     }
 }
 ```
+### When to use flatMap and map
+While there are many scenarios where you would use map and flatMap and its impossible to cover them all, here are some examples.
+
+Pertaining to Lab 5 on KeyableMaps, we could change out KeyableMap's get method to return an ```Optional<U>``` as we want to have null values when searching for a student's details in a roster (see level 6 of Lab 5, where we must return "No Such Records"). As such can using the "getGrade" method on an optional to get the grade from a deeply nested HashMap/roster, we would first we flatMaps to catch null values and turn them into Optional.empty, as only ```Assessment.getGrade()``` can determine whether the student and their module exists in the roster.
+
+```java
+public class KeyableMap<V extends Keyable> implements Keyable {
+
+    private final Map<String, V> dict;
+
+    public Optional<V> get(String key) {
+        return Optional.ofNullable(dict.get(key))
+    }
+}
+
+public class Roster extends KeyableMap<Student> {
+
+    public String getGrade(String ... input) {
+        String student = input[0];
+        String module = input[1];
+        String assessment = input[2];
+        return super.get(student).
+            flatMap((student) -> student.get(module)). // return empty Optional or Optional<Module> as we cannot use .get() on null
+            flatMap((module) -> module.get(assessment)). // return empty Optional or Optional<Assessment> as we cannot use .get() on null
+            map((assessment) -> assessment.getGrade()). // if null then return "No such record", if not null then return using getGrade()
+            orElse("No such record");
+    }
+}
+```
