@@ -34,6 +34,7 @@
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Class-VS-Abstract-Class-VS-Interface">Class VS Abstract Class VS Interface</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Using-Comparable-VS-Comparator">Comparable VS Comparator</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Generic-Types--T-">Generic Types T</a><br/>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/HashMap">HashMap</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Optional">Optional</a><br/>
 </details>
 
