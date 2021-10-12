@@ -39,3 +39,21 @@ List <Integer> evenList =
 System.out.println(evenList.toString());
                               
 ```
+# Lazy Evaluation
+
+# Stream Operations
+Here is a non-exhaustive table of some useful stream operations. Feel free to add more to the table and add examples of how these stream operations can be used!
+
+| Starting a Stream                                                         | Intermediate Operations                                                                                          | Terminal Operations                                                                            |
+|---------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
+| ```Stream.<T>of(...)``` <br/> ```Stream.<T>of(T t)```                     | ```map(Function<? super T, ? extends U> mapper)``` <br/> ```.map((x) -> x.method())```                           | ```collect(Collectors<? super T, U, V> collector)``` <br/> ```.collect(Collectors.toList())``` |
+| ```Stream.<String>concat(Stream<? extends T> a, Stream<? extends T> b)``` | ```filter(Predicate<? super T> pred)``` <br/> ```.filter((x) -> { if x % 2 == 0 return true;})```                |                                                                                                |
+|                                                                           | ```flatMap(Function<? super T, ? extends Stream<? extends U>> mapper)``` <br/> ```.flatMap((x) -> x.stream())``` |                                                                                                |
+|                                                                           | ```peek(Consumer<? super T> action>``` <br/> ```.peek((x) -> System.print.ln(x))```                              |                                                                                                |
+|                                                                           | ```limit(long maximumSize)``` <br/> ```.limit(5)```                                                              |                                                                                                |
+|                                                                           |                                                                                                                  |                                                                                                |
+|                                                                           |                                                                                                                  |                                                                                                |
+|                                                                           |                                                                                                                  |                                                                                                |
+|                                                                           |                                                                                                                  |                                                                                                |
+
+### 
