@@ -49,6 +49,9 @@ Add-AppxPackage C:\Ubuntu.appx
 
 To launch WSL, you can hit <kbd>⊞ Win</kbd> + <kbd>R</kbd> and type in `Ubuntu` followed by <kbd>enter</kbd>. This should bring up the Unix command-line interface for you to interact with the Unix computing environment.
 
+*if there's an error "Windows cannot find 'Ubuntu'", you can try running WSL by hitting <kbd>⊞ Win</kbd> + <kbd>R</kbd> and typing in `wsl` followed by <kbd>enter</kbd>. You will be in the user home directory, navigate to other directories with the `cd` command. eg. `cd Desktop/CS2030/`
+View other directories with the `ls` command.*
+
 ## Getting ready to install tools
 
 Ubuntu comes with `apt` as the package manager, which is a convenient way to list, search, install, update, and uninstall software and libraries in WSL.
