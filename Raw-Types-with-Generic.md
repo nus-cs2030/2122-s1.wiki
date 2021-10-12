@@ -47,7 +47,7 @@ list.get(1) // No error as index 1 contains "Hello"
 list2.get(0) // ClassCastException
 ```
 
-I am able to assign `list` to a variable of type `ArrayList<String>`. An exception is only thrown when I try to access an items in `list2` that isn't of type `String`.
+Assigning `list`, an `ArrayList<Integer>` object, to a variable of type `ArrayList<String>` is allowed. An exception is only thrown when trying to access anny items in `list2` that isn't of type `String`.
 
 # Conclusion
-Althought an absence of type restrictions might seem like a good thing for those coming from dynamic typed languages (e.g. python and javascript), this is actually extremely dangerous in a statically typed language like Java. It allows for "strange" code that breaks the conventions of statically typed languages, causing behaviours that most programmers would not expect. Raw types exist for backwards compatibility reasons and programmers should be careful to avoid explicity using them at all cost.
+Although an absence of type restrictions might seem enticing for those coming from dynamic typed languages (e.g. python and javascript), this is actually extremely dangerous in a statically typed language like Java. It allows for "strange" code that breaks the conventions of statically typed languages, causing behaviours that most programmers would not expect. Raw types exist for backwards compatibility reasons and programmers should be careful to avoid explicity using them at all cost.
