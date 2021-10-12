@@ -9,6 +9,7 @@ Optional is a way to abstract away null checks.
 | orElse          |                       |
 | orElseGet       |                       |
 | stream          |                       |
+| flatMap         |                       |
 
 How to make: `Optional.of(object)` or `Optional.empty()`
 ```java
