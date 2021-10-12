@@ -1,3 +1,4 @@
+# Declarative vs Imperative programming
 The stream data structure was introduced in java 8 and is used in functional programming, where data is manipulated in a self contained data pipeline. Streams aim to replace the for loop and are considered a type of declarative programming as opposed to imperative programming, where we write code that tells the program **_what we want but not how to get it_** instead of **_telling the program step by step how to get what we want_**. 
 
 Thus, in streams we completely remove the need for **_a for loop_** and avoid needing **_state management_** which can cause mutable data structures, leading to bugs (that's why all streams are self-contained).
