@@ -10,7 +10,7 @@ Lets take a look at some examples
 List<Integer> intList = List.<Integer>of(1,2,3,4,5,6,7,8,9,10);
 
 /**
- * note we take not of the "state" of evenList. 
+ * Here we have to take note of the "state" of evenList. 
  * Right now its empty, but it will change its state overtime*
  */
 List<Integer> evenList = new ArrayList<>(); 
@@ -27,7 +27,7 @@ System.out.println(evenList.toString());
 List<Integer> intList = List.<Integer>of(1,2,3,4,5,6,7,8,9,10);
 
 /**
- * here we tell the program to give us everything that is even.
+ * Here we tell the program to give us everything that is even.
  * Note that the stream is self contained, and there's no "state" to be found 
  */
 List <Integer> evenList =  
