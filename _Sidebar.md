@@ -39,6 +39,7 @@
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Optional">Optional</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Streams">Streams</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Parallel-Streams">Parallel Streams</a><br/>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Raw-Types-with-Generic">Raw Types with Generic</a><br/>
 </details>
 
 <details>
