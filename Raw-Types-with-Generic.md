@@ -15,7 +15,7 @@ ArrayList list = new ArrayList<Integer>();
 list = new ArrayList<String>();
 ```
 
-However, do not be mistaken. Raw types are not the same as wildcards. Wildcards come with lots of restrictions that raw types do not have.
+However, do not be mistaken. Raw types are not the same as wildcards. Wildcards come with lots of restrictions that raw types do not have. Said restrictions make wildcards a lot safer to use.
 
 ```
 // Wildcard example
