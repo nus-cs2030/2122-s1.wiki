@@ -36,6 +36,6 @@
 <details>
 <summary><strong>Lecture 8 </strong> </summary>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Optional">Optional</a><br/>
-<a href="https://github.com/nus-cs2030/2122-s1/wiki/Streams">Streams</a></br>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Streams">Streams</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Parallel-Streams">Parallel Streams</a>
 </details>
