@@ -8,7 +8,11 @@ Lets take a look at some examples
 // Imperative Approach
 List<Integer> intList = List.<Integer>of(1,2,3,4,5,6,7,8,9,10);
 
-List<Integer> evenList = new ArrayList<>(); // note we take not of the "state" of evenList, right now its empty, but it will change its state overtime*
+/**
+ * note we take not of the "state" of evenList. 
+ * Right now its empty, but it will change its state overtime*
+ */
+List<Integer> evenList = new ArrayList<>(); 
 
 for (Integer i : intList) { // we instruct the program to loop through the list
     if (i % 2 == 0) { // if the number is even, add to evenList
@@ -21,7 +25,11 @@ System.out.println(evenList.toString());
 // Declarative Approach
 List<Integer> intList = List.<Integer>of(1,2,3,4,5,6,7,8,9,10);
 
-List <Integer> evenList = // here we tell the program to give us everything that is even, note that the stream is self contain, and there's no "state" to be found 
+/**
+ * here we tell the program to give us everything that is even.
+ * Note that the stream is self contained, and there's no "state" to be found 
+ */
+List <Integer> evenList =  
     intList.
         stream().
         filter((x) -> x % 2 == 0).
