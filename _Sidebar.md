@@ -37,6 +37,7 @@
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Generic-Types--T-">Generic Types T</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/HashMap">HashMap</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Optional">Optional</a><br/>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Streams">Streams</a>"<br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Parallel-Streams">Parallel Streams</a><br/>
 </details>
 
