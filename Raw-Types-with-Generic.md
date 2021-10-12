@@ -32,7 +32,14 @@ Base on code like the following, one might assume that raw types are just generi
 
 ```java
 // Raw type example
-ArrayList list = new ArrayList<Integer>();
+ArrayList list = new ArrayList<Object>();
+list.add(1)
+list.add("Hello")
+list.add(1.3)
+System.out.println(list) // Will print [1, Hello, 1.3]
+
+// <Object> example
+ArrayList<Object> list = new ArrayList<Object>();
 list.add(1)
 list.add("Hello")
 list.add(1.3)
@@ -42,12 +49,15 @@ System.out.println(list) // Will print [1, Hello, 1.3]
 However, they would be mistaken as raw types allow for even stranger behaviour.
 
 ```java
-ArrayList<String> list2 = list;
+ArrayList list = new ArrayList<Integer>();
+list.add(1)
+list.add("Hello")
+ArrayList<String> list2 = list; // No error
 list.get(1) // No error as index 1 contains "Hello"
 list2.get(0) // ClassCastException
 ```
 
-Assigning `list`, an `ArrayList<Integer>` object, to a variable of type `ArrayList<String>` is allowed. An exception is only thrown when trying to access anny items in `list2` that isn't of type `String`.
+Assigning `list`, an `ArrayList<Integer>` object, to `list2`, a variable of type `ArrayList<String>`, is allowed. An exception is only thrown when trying to access any items in `list2` that isn't of type `String`.
 
 # Conclusion
 Although an absence of type restrictions might seem enticing for those coming from dynamic typed languages (e.g. python and javascript), this is actually extremely dangerous in a statically typed language like Java. It allows for "strange" code that breaks the conventions of statically typed languages, causing behaviours that most programmers would not expect. Raw types exist for backwards compatibility reasons and programmers should be careful to avoid explicity using them at all cost.
