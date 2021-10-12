@@ -31,6 +31,7 @@
 <summary><strong>Lecture 7 </strong> </summary>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Generic-Types--T-">Generic Types T</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/HashMap">HashMap</a><br/>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Raw-Types-with-Generic">Raw Types with Generic</a><br/>
 </details>
 
 <details>
