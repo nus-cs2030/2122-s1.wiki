@@ -1,4 +1,4 @@
-When declaring a variable or instantiating an object of a generic class, one might notice that Java does not produce any error if the type parameter is left out. Said syntax is valid as what you're doing is creating a variable or instantiating an object of a raw type. The following is an example of declaring a variable of a raw type.
+When declaring a variable or instantiating an object of a generic class, one might notice that Java does not produce any error if the type parameter is left out. Said syntax is valid as what you're doing is creating a variable or instantiating an object of a raw type.
 
 `ArrayList list = new ArrayList<Integer>();`
 
