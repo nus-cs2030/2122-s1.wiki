@@ -36,6 +36,6 @@ This will list out all the running tmux sessions. An example output is:
 Take note of the session name which is the string before the `:` (in this case it is `0`) as you will need it in the next step. By default, the string should just be a number unless you explicitly named the session.
 
 ```
-tmux attatch -t <session_name>
+$ tmux attatch -t 0
 ```
-This will attach to the session with the specified session name.
+This will attach to the session named `0`. You can replace `0` with the name of whatever session you would like to attach to.
