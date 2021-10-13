@@ -28,7 +28,7 @@ list.add(1) // No error
 ```
 
 # Not Object
-Base on code like the following, one might assume that raw types are just generic types that use the `Object` type parameter.
+Based on code like the following, one might assume that raw types are just generic types that use the `Object` type parameter.
 
 ```java
 // Raw type example
