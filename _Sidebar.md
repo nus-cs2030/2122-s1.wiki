@@ -36,7 +36,7 @@
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/SOLID-Principles">SOLID Principles</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Class-VS-Abstract-Class-VS-Interface">Class VS Abstract Class VS Interface</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Using-Comparable-VS-Comparator">Comparable VS Comparator</a><br/>
-<a href="https://github.com/nus-cs2030/2122-s1/wiki/Generic-Types--T-">Generic Types T</a><br/>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Generic-Types--T">Generic Types T</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/HashMap">HashMap</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Raw-Types-with-Generic">Raw Types with Generic</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Lambda-expression">Lambda expression</a><br/>
