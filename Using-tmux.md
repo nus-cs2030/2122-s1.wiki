@@ -16,5 +16,9 @@ By default, you can enter tmux’s command mode by using a keyboard sequence cal
 | `CTRL+b` `%`  (i.e. `CTRL+b` `SHIFT+5`) | Split current pane horizontally into two panes |
 | `CTRL+b` `"`  (i.e. `CTRL+b` `SHIFT+'`) | Split current pane vertically into two panes |
 | `CTRL+b` `o` / `CTRL+b` `;` / `CTRL+b` `UP/DOWN/LEFT/RIGHT` | Go to the next pane |
+| `CTRL+b+UP/DOWN/LEFT/RIGHT` | Resize current pane |
 | `CTRL+b` `[` `UP/DOWN/LEFT/RIGHT` (`q` to quit) | Scrolling with keys |
 | `CTRL+b` `x` / `exit` | Close the current pane |
+| `CTRL+b` `c` | Create a new tab |
+| `CTRL+b` `<number>` | Switch to the tab at the specified number |
+| `CTRL+b` `d` | Detach the tmux session |
