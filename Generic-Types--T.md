@@ -8,7 +8,7 @@ ArrayList<Object> objList = new ArrayList<>();
 
 Making an object with a generic type is good for reusability where the same object can be used in different situations, just with the type of some fields being different.
 
-To appreciate how generic types can make creating similar subclasses alot more convenient, let's suppose we want to implement a DogList of Dogs and a CatList of Cats which inherits from Animal, with tasks delegated to an internal ArrayList, similar to Lecture 8. You could implement them separately:
+To appreciate how generic types can make creating similar subclasses alot more convenient, let's suppose we want to implement a DogList of Dogs and a CatList of Cats (where Dog and Cat inherit from Animal), with tasks delegated to an internal ArrayList, similar to Lecture 8. You could implement them separately:
 
 ```java
 class DogList<Dog> {
