@@ -21,7 +21,6 @@ By default, you can enter tmux’s command mode by using a keyboard sequence cal
 | `CTRL+b` `x` / `exit` | Close the current pane |
 | `CTRL+b` `c` | Create a new tab |
 | `CTRL+b` `<number>` | Switch to the tab at the specified number |
-| `CTRL+b` `d` | Detach the tmux session |
 
 ## Attaching to a session
 Let's say you're in the middle of a lab or PA and your computer loses connection to the internet or crashes. Thankfully, if you're using tmux, you can resume from where you left off by attaching to the previous tmux session.
