@@ -11,8 +11,10 @@ $ tmux
 By default, you can enter tmux’s command mode by using a keyboard sequence called the prefix shortcut. The default is `CTRL+b`, but in PE node, the default is `CTRL+a`. (You can customise the prefix shortcut by creating/editing the `~/.tmux.conf` file)
 
 ## Useful commands
-* Split current pane horizontally into two panes: `CTRL+b` `%`  (i.e. `CTRL+b` `SHIFT+5`) 
-* Split current pane vertically into two panes: `CTRL+b` `"`  (i.e. `CTRL+b` `SHIFT+'`) 
-* Go to the next pane: `CTRL+b` `o` / `CTRL+b` `;` / `CTRL+b` `UP/DOWN/LEFT/RIGHT`
-* Scrolling with keys: `CTRL+b` `[` `UP/DOWN/LEFT/RIGHT` (`q` to quit)
-* Close the current pane: `CTRL+b` `x` / `exit`
+| Hotkey | Description |
+| --- | --- |
+| `CTRL+b` `%`  (i.e. `CTRL+b` `SHIFT+5`) | Split current pane horizontally into two panes |
+| `CTRL+b` `"`  (i.e. `CTRL+b` `SHIFT+'`) | Split current pane vertically into two panes |
+| `CTRL+b` `o` / `CTRL+b` `;` / `CTRL+b` `UP/DOWN/LEFT/RIGHT` | Go to the next pane |
+| `CTRL+b` `[` `UP/DOWN/LEFT/RIGHT` (`q` to quit) | Scrolling with keys |
+| `CTRL+b` `x` / `exit` | Close the current pane |
