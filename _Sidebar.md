@@ -32,6 +32,7 @@
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Lecture-2-Summary">Lecture 2 Summary</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Lecture-3-Summary-%28Polymorphism%29">Lecture 3 Summary (Polymorphism)</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Compile-Time-Type-VS-Runtime-Type">Compile Time Type VS Runtime Type</a><br/>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Abstraction,-Encapsulation,-Inheritance,-and-Polymorphism">Abstraction, Encapsulation, Inheritance, and Polymorphism</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/SOLID-Principles">SOLID Principles</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Class-VS-Abstract-Class-VS-Interface">Class VS Abstract Class VS Interface</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Using-Comparable-VS-Comparator">Comparable VS Comparator</a><br/>
