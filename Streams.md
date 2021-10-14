@@ -7,7 +7,7 @@ Lets take a look at some examples
 
 ```java
 // Imperative Approach
-List<Integer> intList = List.<Integer>of(1,2,3,4,5,6,7,8,9,10);
+List<Integer> intList = List.<Integer>of(1, 2, 3, 4, 5, 6, 7, 8, 9, 10);
 
 /**
  * Here we have to take note of the "state" of evenList. 
@@ -24,11 +24,11 @@ for (Integer i : intList) { // we instruct the program to loop through the list
 System.out.println(evenList.toString());
 
 // Declarative Approach
-List<Integer> intList = List.<Integer>of(1,2,3,4,5,6,7,8,9,10);
+List<Integer> intList = List.<Integer>of(1, 2, 3, 4, 5, 6, 7, 8, 9, 10);
 
 /**
  * Here we tell the program to give us everything that is even.
- * Note that the stream is self contained, and there's no "state" to be found 
+ * Note that the stream is self-contained, and there's no "state" to be found 
  */
 List <Integer> evenList =  
     intList.
@@ -47,12 +47,12 @@ Here is a non-exhaustive table of some useful stream operations. Feel free to ad
 | Starting a Stream                                                         | Intermediate Operations                                                                                          | Terminal Operations                                                                            |
 |---------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
 | ```Stream.<T>of(...)``` <br/> ```Stream.<T>of(T t)```                     | ```map(Function<? super T, ? extends U> mapper)``` <br/> ```.map((x) -> x.method())```                           | ```collect(Collectors<? super T, U, V> collector)``` <br/> ```.collect(Collectors.toList())``` |
-| ```Stream.<T>concat(Stream<? extends T> a, Stream<? extends T> b)``` | ```filter(Predicate<? super T> pred)``` <br/> ```.filter((x) -> { if x % 2 == 0 return true;})```                | ```forEach(Consumer<? super T> action``` <br/> ```.forEach((x) -> System.out.println(x))```    |
-|                                                                           | ```flatMap(Function<? super T, ? extends Stream<? extends U>> mapper)``` <br/> ```.flatMap((x) -> x.stream())``` | ```noneMatch(Predicate<? super T> pred)```                                                     |
+| ```Stream.<T>concat(Stream<? extends T> a, Stream<? extends T> b)``` | ```filter(Predicate<? super T> pred)``` <br/> ```.filter((x) -> { if x % 2 == 0 return true;})```                | ```forEach(Consumer<? super T> action)``` <br/> ```.forEach((x) -> System.out.println(x))```    |
+| ```Stream.<T>iterate(T a, Predicate limiter, Function increment)```       | ```flatMap(Function<? super T, ? extends Stream<? extends U>> mapper)``` <br/> ```.flatMap((x) -> x.stream())``` | ```noneMatch(Predicate<? super T> pred)```                                                     |
 |                                                                           | ```peek(Consumer<? super T> action>``` <br/> ```.peek((x) -> System.print.ln(x))```                              | ```allMatch(Predicate<? super T? pred)```                                                      |
 |                                                                           | ```limit(long maximumSize)``` <br/> ```.limit(5)```                                                              | ```anyMatch(Predicate<? super T> pred)```                                                      |
 |                                                                           |                                                                                                                  | ```min(Comparator<? super T> comparator)``` <br/> ```max(Comparator<? super T> comparator)```  |
-|                                                                           |                                                                                                                  |                                                                                                |
-|                                                                           |                                                                                                                  |                                                                                                |
+|                                                                           |                                                                                                                  |`.sum()`<br/>`.count()`                                                                         |
+|                                                                           |                                                                                                                  |`<U> U reduce(U identity, BiFunction<U, ? super T, U> accumulator, BinaryOperator<U> combiner)`<br/>`.reduce(U identity, BiFunction<U, ? super T, U> accumulator, BinaryOperator<U> combiner)`                                                        |
 |                                                                           |                                                                                                                  |                                                                                                |
 ### 
