@@ -53,7 +53,7 @@ ArrayList list = new ArrayList<Integer>();
 list.add(1) // Valid but there will be a warning
 list.add("Hello") // Also valid but there will be a warning
 ArrayList<String> list2 = list; // No error
-list.get(1) // No error as index 1 contains "Hello"
+list2.get(1) // No error as index 1 contains "Hello"
 list2.get(0) // ClassCastException
 ```
 
