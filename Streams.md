@@ -78,6 +78,51 @@ Stream.of("one", "two", "three", "four")
 
 ```java
 Stream<User> userStream = Stream.of(new User("Russell"), new User("Henry"), new User("Alvin"));
-userStream.peek(u -> u.setName(u.getName().toLowerCase()))
+userStream.peek(u -> u.setName(u.getName().toLowerCase())) // useful for HashMaps too!
   .forEach((user) -> System.out.println(user));
+```
+keep in mind that ultimately ```peek()``` was mainly designed for debugging and should be used as such.
+
+# Converting Between Streams, Arrays, ArrayLists and List
+Feel free to add in more methods on how to convert list and arrays to streams so that stream operations can be applied on it
+
+### X -> into ArrayList
+* Array -> ArrayList
+```java
+int[] intArray = {0, 1, 2, 3}; // primitive
+ArrayList<Integer> intArrayList = IntStream.of(intArray)
+    .boxed()  // boxed method converts int -> into Integer
+    .collect(Collectors.toCollection(() -> new ArrayList<Integer>()));
+
+Integer[] integerArray = {0, 1, 2, 3};
+ArrayList<Integer> IntegerArrayList= new ArrayList<>(Arrays.asList(integerArray));
+```
+* Array -> List
+```java
+int[] intArray = {0, 1, 2, 3}; // primitive
+ArrayList<Integer> intArrayList = IntStream.of(intArray)
+    .boxed()  // boxed method converts int -> into Integer
+    .collect(Collectors.toList());
+
+Integer[] integerArray = {0, 1, 2, 3};
+List<Integer> IntegerArrayList= new ArrayList<>(Arrays.asList(integerArray));
+```
+
+### X -> Array
+* ArrayList -> Array
+```java
+List<Double> floatingNumbers = List.<Double>of(1.00, 2.00, 3.00, 4.00);
+double[] doubleArray = floatingNumbers.stream().mapToDouble((x) -> x.doubleValue()).toArray();
+```
+
+### X -> Stream
+* ArrayList -> Stream
+```java
+List<Integer> intArrayList = List.<Integer>of(1, 2, 3, 4, 5);
+Stream<Integer> intStream = intArrayList.stream();
+```
+* Array -> Stream
+```java
+int[] intArray = new int[] {1, 2, 3, 4, 5};
+Stream<Integer> intStream = Arrays.stream(intArray);
 ```
