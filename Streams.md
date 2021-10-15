@@ -55,4 +55,29 @@ Here is a non-exhaustive table of some useful stream operations. Feel free to ad
 |                                                                           |                                                                                                                  |`.sum()`<br/>`.count()`                                                                         |
 |                                                                           |                                                                                                                  |`<U> U reduce(U identity, BiFunction<U, ? super T, U> accumulator, BinaryOperator<U> combiner)`<br/>`.reduce(U identity, BiFunction<U, ? super T, U> accumulator, BinaryOperator<U> combiner)`                                                        |
 |                                                                           |                                                                                                                  |                                                                                                |
-### 
+### Peek
+Peek is an intermediate operation, which means that its best used together with a terminal operation for it to work. **_Generally, the peek operation is usually used to debug the stream, by printing out the elements past a certain point in the data pipeline_**. 
+
+An example of using ```peek()``` wrongly would be put the ```peek()``` at the end of the stream pipeline without a terminal operation like so:
+```java
+Stream<String> nameStream = Stream.<String>of("Russell", "Henry", "Alvin");
+nameStream.peek((x) -> System.out.println(x));
+```
+The above code will not output anything. To actually print something, you would need the terminal operation forEach()
+
+Here's an example of using peek to debug a stream pipeline:
+```java
+Stream.of("one", "two", "three", "four")
+  .filter(e -> e.length() > 3)
+  .peek(e -> System.out.println("Filtered value: " + e))
+  .map(String::toUpperCase)
+  .peek(e -> System.out.println("Mapped value: " + e))
+  .collect(Collectors.toList());
+```
+```peek()``` can also be used to **_alter the inner state of the element without completely replacing the element like ```map()```_**. For example:
+
+```java
+Stream<User> userStream = Stream.of(new User("Russell"), new User("Henry"), new User("Alvin"));
+userStream.peek(u -> u.setName(u.getName().toLowerCase()))
+  .forEach((user) -> System.out.println(user));
+```
