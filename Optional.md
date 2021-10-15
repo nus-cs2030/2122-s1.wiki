@@ -38,6 +38,7 @@ startingNumber = Optional.<Integer>ofNullable(null);
 startingNumber.orElse(countToOneBillion()); // since the Optional.isEmpty, we count to one billion
 startingNumber.orElseGet(() -> countToOneBillion());
 ```
+This is an example of "caching" as mentioned in Lecture 9 on Lazy Evaluation
 
 ## Optional ```map``` vs Optional ```flatMap```
 
