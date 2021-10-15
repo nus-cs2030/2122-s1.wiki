@@ -1,5 +1,5 @@
-## All About Optionals
-Optional is a way to abstract away null checks.
+# How I Learned to Stop Worrying about null and Love the Optional
+Optional is java's way to abstract away null checks as java is not null safe by default unlike other languages like dart and rust.
 
 | Useful          | Breaks Tell-Don't-Ask |
 |-----------------|-----------------------|
@@ -11,14 +11,35 @@ Optional is a way to abstract away null checks.
 | stream          |                       |
 | flatMap         |                       |
 
-How to make: `Optional.of(object)` or `Optional.empty()`
+How to make: `Optional.<T>of(object)` or `Optional.empty()`
 ```java
 Optional.<Circle>of(new Circle(new Point(0, 0), 1))
 Optional.empty()
 // use this if object passed in might be null, to get empty Optional in that case instead of NullPointerException 
-Optional.<Integer>ofNullable(null)
+Optional.<Integer>ofNullable(null) // Optional contains Optional.empty()
+
+// by default, Optionals doesn't let you put in null values unless explicitly stated
+Optional.<Integer>of(null) // throws NullPointerException
 ```
-## Optional map vs Optional flatMap
+## Optional ```orElse()``` vs ```orElseGet()```
+* ```orElse()``` will call the function inside of it regardless of whether the ```Optional.isPresent == true```.
+* ```orELseGet()``` will only call the function inside of it if ```Optional.isPresent == false```. If ```Optional.isPresent == true```, then no function will be called
+
+Both methods are very similar. However, its best if you use ```orElseGet()``` to avoid calling **_expensive_** functions unnecessarily. For example:
+```java
+// countToOneBillion() takes the startingNumber and counts to a billion
+// As you can see, countToOneBillion() is a very expensive operation, and should only be called if needed
+Optional<Integer> startingNumber = Optional.<Integer>ofNullable(1);
+startingNumber.isPresent(); // true
+startingNumber.orElse(countToOneBillion()); // even though the optional has a value, we still count to a billion, which not what we want
+startingNumber.orElseGet(() -> countToOneBillion()); // we don not count to a billion as the Optional has a value
+
+startingNumber = Optional.<Integer>ofNullable(null);
+startingNumber.orElse(countToOneBillion()); // since the Optional.isEmpty, we count to one billion
+startingNumber.orElseGet(() -> countToOneBillion());
+```
+
+## Optional ```map``` vs Optional ```flatMap```
 
 Ah the age of question, what's the difference between `Optional.flatMap` vs `Optional.map` and when should I use which? 
 
