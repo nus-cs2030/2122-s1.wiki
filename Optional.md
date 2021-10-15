@@ -15,7 +15,8 @@ How to make: `Optional.of(object)` or `Optional.empty()`
 ```java
 Optional.<Circle>of(new Circle(new Point(0, 0), 1))
 Optional.empty()
-Optional.<Integer>ofNullable(null) // use this if the object passed in might be null, so we can get an empty optional in that case.
+// use this if object passed in might be null, to get empty Optional in that case instead of NullPointerException 
+Optional.<Integer>ofNullable(null)
 ```
 ## Optional map vs Optional flatMap
 
