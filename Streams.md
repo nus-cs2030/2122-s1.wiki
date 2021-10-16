@@ -55,6 +55,34 @@ Here is a non-exhaustive table of some useful stream operations. Feel free to ad
 |                                                                           |                                                                                                                  |`.sum()`<br/>`.count()`                                                                         |
 |                                                                           |                                                                                                                  |`<U> U reduce(U identity, BiFunction<U, ? super T, U> accumulator, BinaryOperator<U> combiner)`<br/>`.reduce(U identity, BiFunction<U, ? super T, U> accumulator, BinaryOperator<U> combiner)`                                                        |
 |                                                                           |                                                                                                                  |                                                                                                |
+### Iterate
+To start of an empty stream, we can use ```Stream.iterate``` to return an infinite sequential ordered Stream by applying a function f to an initial element seed, creating a stream which consists of an initial seed Ex: f(seed), f(f(seed)), etc...
+
+There are 2 types of ```Stream.iterate``` implementations, the first one starts off with an initial seed, and a function to apply to that seed for the next value and so on
+```java
+/**
+ * Initial Seed/starting value is 0
+ * Subsequently + 1 to each value
+ **/
+Stream<Integer> integers = Stream.iterate(0, (x) -> x + 1);
+// 0, 1, 2, 3 ...
+
+// demostrate using IntStream
+IntStream.iterate(1, (x) -> x + 1)
+```
+The second one starts off with an initial seed, a predicate that decides whether the stream will continue applying the function f, and the function to apply to the seed and subsequent values. Do note if the seed does not pass the predicate, the stream will be empty. If the predicate check is false, the stream will end.
+```java
+Stream.iterate(1, (x) -> x <= 20, (x) -> x * 2)
+    .forEach((x) -> System.print.ln(x));
+// stream will end when 20 is reached
+// 1, 2, 4, 8, 16
+
+Stream.iterate(5, (x) -> x <= 0, (x) -> x - 1).
+    forEach((x) -> System.print.ln(x));
+// no output since there the first seed would not pass the predicate.
+// returns an empty stream
+```
+
 ### Peek
 Peek is an intermediate operation, which means that its best used together with a terminal operation for it to work. **_Generally, the peek operation is usually used to debug the stream, by printing out the elements past a certain point in the data pipeline_**. 
 
