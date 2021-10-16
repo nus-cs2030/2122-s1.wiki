@@ -77,8 +77,8 @@ Stream.iterate(1, (x) -> x <= 20, (x) -> x * 2)
 // stream will end when 20 is reached
 // 1, 2, 4, 8, 16
 
-Stream.iterate(5, (x) -> x <= 0, (x) -> x - 1).
-    forEach((x) -> System.print.ln(x));
+Stream.iterate(5, (x) -> x <= 0, (x) -> x - 1)
+    .forEach((x) -> System.print.ln(x));
 // no output since there the first seed would not pass the predicate.
 // returns an empty stream
 ```
