@@ -54,5 +54,6 @@
 <a href="https://docs.oracle.com/en/java/javase/11/docs/api/index.html" target="_blank">JDK 11 API Docs</a><br/>
 <a href="https://codecrunch.comp.nus.edu.sg/"  target="_blank">Codecrunch</a><br/>
 <a href = "https://docs.oracle.com/javase/tutorial/" target= "_blank"> Official Java Tutorial (Oracle) </a> <br/>
+<a href = "https://github.com/nus-cs2030/2122-s1/blob/main/Additional_tools/vim_cheatsheet.md" target= "_blank">Vim Cheatsheet by Eclipse-Dominator</a><br/>
 
 </details>
