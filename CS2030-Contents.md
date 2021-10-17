@@ -43,3 +43,19 @@
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Streams">Streams</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Parallel-Streams">Parallel Streams</a>
 </details>
+
+<details>
+<summary><strong>Lecture 9 </strong> </summary>
+</details>
+
+<details>
+<summary><strong>Lecture 10 </strong> </summary>
+</details>
+
+<details>
+<summary><strong>Lecture 11 </strong> </summary>
+</details>
+
+<details>
+<summary><strong>Lecture 12 </strong> </summary>
+</details>
