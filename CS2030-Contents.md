@@ -8,6 +8,8 @@
 <details>
 <summary><strong>Lecture 2 </strong> </summary>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Lecture-2-Summary">Lecture 2 Summary</a>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Access-Modifiers">Lecture 2 Summary</a>
+
 </details>
 
 <details>
