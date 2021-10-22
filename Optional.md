@@ -32,7 +32,7 @@ Both methods are very similar. However, its best if you use ```orElseGet()``` to
 Optional<Integer> startingNumber = Optional.<Integer>ofNullable(1);
 startingNumber.isPresent(); // true
 startingNumber.orElse(countToOneBillion()); // even though the optional has a value, we still count to a billion, which not what we want
-startingNumber.orElseGet(() -> countToOneBillion()); // we don not count to a billion as the Optional has a value
+startingNumber.orElseGet(() -> countToOneBillion()); // we do not count to a billion as the Optional has a value
 
 startingNumber = Optional.<Integer>ofNullable(null);
 startingNumber.orElse(countToOneBillion()); // since the Optional.isEmpty, we count to one billion
