@@ -47,10 +47,10 @@ Here is a non-exhaustive table of some useful stream operations. Feel free to ad
 | Starting a Stream                                                         | Intermediate Operations                                                                                          | Terminal Operations                                                                            |
 |---------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
 | ```Stream.<T>of(...)``` <br/> ```Stream.<T>of(T t)```                     | ```map(Function<? super T, ? extends U> mapper)``` <br/> ```.map((x) -> x.method())```                           | ```collect(Collectors<? super T, U, V> collector)``` <br/> ```.collect(Collectors.toList())``` |
-| ```Stream.<T>concat(Stream<? extends T> a, Stream<? extends T> b)``` | ```filter(Predicate<? super T> pred)``` <br/> ```.filter((x) -> { if x % 2 == 0 return true;})```                | ```forEach(Consumer<? super T> action)``` <br/> ```.forEach((x) -> System.out.println(x))``` <br/> ```.forEach(System.out::println)```    |
+| ```Stream.<T>concat(Stream<? extends T> a, Stream<? extends T> b)``` | ```filter(Predicate<? super T> pred)``` <br/> ```.filter((x) -> { if x % 2 == 0 return true;})```                | ```forEach(Consumer<? super T> action)``` <br/> ```.forEach((x) -> System.out.println(x))``` <br/> ```.forEach(System.out::println)```    | 
 | ```Stream.<T>iterate(T a, Predicate limiter, Function increment)```<br/>```Stream.<T>iterate(T seed, UnaryOperator<T> next)``` | ```flatMap(Function<? super T, ? extends Stream<? extends U>> mapper)``` <br/> ```.flatMap((x) -> x.stream())``` | ```noneMatch(Predicate<? super T> pred)```                                                     |
 |```IntStream.range(1, n)```<br/>```IntStream.rangeClosed(1, n)```                                                                        | ```peek(Consumer<? super T> action>``` <br/> ```.peek((x) -> System.print.ln(x))```                              | ```allMatch(Predicate<? super T? pred)```                                                      |
-|                                                                           | ```limit(long maximumSize)``` <br/> ```.limit(5)```                                                              | ```anyMatch(Predicate<? super T> pred)```                                                      |
+|```Stream.<T>.generate(Supplier<? extends T> s)```                         | ```limit(long maximumSize)``` <br/> ```.limit(5)```                                                              | ```anyMatch(Predicate<? super T> pred)```                                                      |
 |                                                                           |                                                                                                                  | ```min(Comparator<? super T> comparator)``` <br/> ```max(Comparator<? super T> comparator)```  |
 |                                                                           |                                                                                                                  |`.sum()`<br/>`.count()`                                                                         |
 |                                                                           |                                                                                                                  |`<U> U reduce(U identity, BiFunction<U, ? super T, U> accumulator, BinaryOperator<U> combiner)`<br/>`.reduce(U identity, BiFunction<U, ? super T, U> accumulator, BinaryOperator<U> combiner)`                                                        |
@@ -81,6 +81,26 @@ Stream.iterate(5, (x) -> x <= 0, (x) -> x - 1)
     .forEach((x) -> System.print.ln(x));
 // no output since there the first seed would not pass the predicate.
 // returns an empty stream
+```
+
+### Generate
+Another way to start a stream is to use `generate` along with a `Supplier` function. This will create an infinite stream based on the values returned from the `Supplier`'s `get()` method.
+For example, generating an infinite stream of `5`s:
+```java
+Stream<Integer> stream = Stream.<Integer>.generate(() -> 5);
+```
+Or generating an infinite stream of random integers from 1 to 10:
+```java
+Stream<Integer> stream = Stream.<Integer>generate(() -> (int) Math.ceil(Math.random() * 10));
+```
+Since the stream generated is infinite, `limit()` should be used when terminating the stream:
+```java
+stream.limit(20).forEach(System.out::println)
+```
+Note that the method signature is `Stream<T> generate(Supplier<? extends T> s)`, meaning the supplier can return any subclass of `T`. For instance, the following methods are valid:
+```java
+Stream<Number> stream = Stream.<Number>generate(() -> 5);
+Stream<Object> stream = Stream.<Object>generate(() -> "s");
 ```
 
 ### Peek
