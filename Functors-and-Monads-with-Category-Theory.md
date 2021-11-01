@@ -1,0 +1,19 @@
+# Functors and Monads with Category Theory
+
+## Category
+
+A category consists of objects and arrows/morphisms between objects. There may be more than one arrow between objects, and arrows may point from an object to itself.
+1. You can compose arrows a:X->Y and b:Y->Z to make an arrow (b after a):X->Z, and arrow composition is associative.
+2. There is an identity arrow e:X->X that when composed with an arrow a:X->Y, (a after e) = a and when composed with an arrow b:Y->X, (e after b) = b.
+
+## Why is category theory useful?
+
+Let's view all the object types in Java as the objects of a category. The pure functions can form arrows, based off the input type and output type of the functions. Functions can be composed, and the identity function can be defined for every type.
+
+## Functor
+
+A functor is a mapping from the objects and arrows of a category to the objects and arrows of another category that preserves structure. That is, if arrow a:X->Y and b:Y->Z are arrows in category C, then F(a):F(X)->F(Y) and F(b):F(Y)->F(Z) are arrows in the category F(C). Since structure is preserved, F(b after a)=F(b) after F(a). Functors are also known as covariant functors. However, if structure is preserved in the reverse direction, such that F(b after a)=F(a) after F(b), this is a contravariant functor. These two terms also get used in Generics, using a slightly different category.
+
+## Functor (as a programming concept)
+
+We consider the `Optional` functor mapping the object type `T` to the object type `Optional<T>`. Every object type can be mapped, using `Optional.of` (or `Optional.ofNullable`). A function `f` can be changed into `x->x.map(f)` so that it can work with an `Optional<>` input.
