@@ -12,8 +12,30 @@ Let's view all the object types in Java as the objects of a category. The pure f
 
 ## Functor
 
-A functor is a mapping from the objects and arrows of a category to the objects and arrows of another category that preserves structure. That is, if arrow a:X->Y and b:Y->Z are arrows in category C, then F(a):F(X)->F(Y) and F(b):F(Y)->F(Z) are arrows in the category F(C). Since structure is preserved, F(b after a)=F(b) after F(a). Functors are also known as covariant functors. However, if structure is preserved in the reverse direction, such that F(b after a)=F(a) after F(b), this is a contravariant functor. These two terms also get used in Generics, using a slightly different category.
+A functor is a mapping from the objects and arrows of a category to the objects and arrows of another category that preserves structure. That is, if arrow a:X->Y and b:Y->Z are arrows in category C, then F(a):F(X)->F(Y) and F(b):F(Y)->F(Z) are arrows in the category F(C). Since structure is preserved, F(b after a)=F(b) after F(a). Functors are also known as covariant functors. However, if structure is preserved in the reverse direction, such that F(b after a)=F(a) after F(b), this is a contravariant functor. These two terms also get used in generics, using a slightly different category.
 
 ## Functor (as a programming concept)
 
 We consider the `Optional` functor mapping the object type `T` to the object type `Optional<T>`. Every object type can be mapped, using `Optional.of` (or `Optional.ofNullable`). A function `f` can be changed into `x->x.map(f)` so that it can work with an `Optional<>` input.
+
+In general, generics that support mapping are essentially functors. Consider mapping `T` to `Stream<T>`, and every element in `T` can be mapped using a function.
+
+## Covariant and Contravariant Functors
+
+Consider the category of all Java types, where arrows go from superclasses to subclasses. We take a class to be `super` or `extends` itself.
+
+We observe how generic types are defined.
+```
+<generic-types> return-type function-name(generic-type identifier, ...) {
+    // function body
+}
+```
+Some of the types may need to be related to each other, for example, I might need `T extends Number`. We can view this as a simple category of two objects, `T` and `Number`, and a nontrivial arrow from `Number` to `T`. We need to find a correspondence where this category matches up with the category of all Java types, that is a functor.
+
+
+
+
+
+
+Consider making an array `T[]`. It can store any object which is `T` or of a subclass of `T`.
+
