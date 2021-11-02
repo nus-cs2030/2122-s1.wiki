@@ -37,6 +37,7 @@
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/HashMap">HashMap</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Raw-Types-with-Generic">Raw Types with Generic</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Lambda-expression">Lambda expression</a><br/>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Visualization-for-PECS">Visualization for PECS<br/>
 </details>
 
 <details>
@@ -56,6 +57,7 @@
 
 <details>
 <summary><strong>Lecture 11 </strong> </summary>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Functors-and-Monads-with-Category-Theory">Functors and Monads with Category Theory<br/>
 </details>
 
 <details>
