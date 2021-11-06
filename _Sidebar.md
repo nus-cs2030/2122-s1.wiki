@@ -41,7 +41,7 @@
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/HashMap">HashMap</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Raw-Types-with-Generic">Raw Types with Generic</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Lambda-expression">Lambda expression</a><br/>
-<a href="https://github.com/nus-cs2030/2122-s1/wiki/Visualization-for-PECS">Visualization for PECS<br/>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Visualization-for-PECS">PECS (Producer Extends Consumer Super)<br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Optional">Optional</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Streams">Streams</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Parallel-Streams">Parallel Streams</a><br/>
