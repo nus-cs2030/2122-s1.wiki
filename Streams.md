@@ -131,6 +131,48 @@ userStream.peek(u -> u.setName(u.getName().toLowerCase())) // useful for HashMap
 ```
 keep in mind that ultimately ```peek()``` was mainly designed for debugging and should be used as such.
 
+### Filter
+Returns a stream consisting of the elements of this stream passes the predicate. Uses the SAM ```test``` on each element
+```java
+IntStream
+    .rangeClosed(1, 10)
+    .filter(x -> x % 2 == 0)
+    .forEach((x) -> System.out.println(x));
+// 2, 4, 6, 8, 10
+```
+
+### Map
+Applys the given function on each element, expects the returned type to be the same. Uses the SAM ```apply``` on each element
+```java
+IntStream
+    .rangeClose(1, 5)
+    .map((x) -> x + 1)
+    .forEach((x) -> System.out.println(x));
+// 2, 3, 4, 5, 6
+```
+
+### FlatMap
+Stream flatMap(Function mapper) returns a stream consisting of the results of replacing each element of this stream with the contents of a mapped stream produced by applying the provided mapping function to each element. flatMap() is the combination of a map and a flat operation i.e, it applies a function to elements as well as flatten them.
+```java
+IntStream
+    .rangeClosed(1, 3)
+    .flatMap((x) -> IntStream. // must return a Stream
+        rangeClosed(1, x))
+    .forEach((x) -> System.out.println(x));
+// 1, 1, 2, 1, 2, 3
+```
+### Limit
+Returns a stream consisting of the elements of this stream, where size of the stream will be no larger than the inputed MaxSize in ```limit()```.
+```java
+IntStream
+    .iterate(2, x -> x + 2)
+    .limit(5)
+    .forEach((x) -> System.out.println(x));
+// 2, 4, 6, 8, 10 -> 5 elements
+```
+
+
+
 # Converting Between Streams, Arrays, ArrayLists and List
 Feel free to add in more methods on how to convert list and arrays to streams so that stream operations can be applied on it
 
