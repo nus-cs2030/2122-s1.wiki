@@ -22,7 +22,9 @@ In general, generics that support mapping are essentially functors. Consider map
 
 ## Covariant and Contravariant Functors
 
-Consider the category of all Java types, where arrows go from superclasses to subclasses. We take a class to be `super` or `extends` itself.
+Consider the category of all Java types, where arrows go from superclasses to subclasses. We take a class to be `super` or `extends` itself. Essentially, this category demonstrates the idea of substitution, where superclass compile time types can store subclass runtime types.
+
+However, if we consider the type of a `Consumer`, then subclass types can be replaced with superclass types, drawing the arrows in the opposite direction on. The idea of reversing the direction of the arrows is related to the notion of a contravariant functor. If the arrows remain the same direction, that makes it a covariant functor.
 
 We observe how generic types are defined.
 ```
@@ -32,10 +34,10 @@ We observe how generic types are defined.
 ```
 Some of the types may need to be related to each other, for example, I might need `T extends Number`. We can view this as a simple category of two objects, `T` and `Number`, and a nontrivial arrow from `Number` to `T`. We need to find a correspondence where this category matches up with the category of all Java types, that is a functor.
 
-
-
-
-
-
 Consider making an array `T[]`. It can store any object which is `T` or of a subclass of `T`.
+
+```
+Object[] objArr = new Integer[30]; // okay 
+objArr[0] = ""; // oh no
+```
 
