@@ -176,7 +176,7 @@ IntStream
 # Converting Between Streams, Arrays, ArrayLists and List
 Feel free to add in more methods on how to convert list and arrays to streams so that stream operations can be applied on it
 
-### X -> into ArrayList
+### X -> ArrayList
 * Array -> ArrayList
 ```java
 int[] intArray = {0, 1, 2, 3}; // primitive
@@ -185,7 +185,7 @@ ArrayList<Integer> intArrayList = IntStream.of(intArray)
     .collect(Collectors.toCollection(() -> new ArrayList<Integer>()));
 
 Integer[] integerArray = {0, 1, 2, 3};
-ArrayList<Integer> IntegerArrayList= new ArrayList<>(Arrays.asList(integerArray));
+ArrayList<Integer> integerArrayList= new ArrayList<>(Arrays.asList(integerArray));
 ```
 * Array -> List
 ```java
@@ -195,7 +195,21 @@ ArrayList<Integer> intArrayList = IntStream.of(intArray)
     .collect(Collectors.toList());
 
 Integer[] integerArray = {0, 1, 2, 3};
-List<Integer> IntegerArrayList= new ArrayList<>(Arrays.asList(integerArray));
+List<Integer> integerArrayList= new ArrayList<>(Arrays.asList(integerArray));
+```
+
+* Stream -> List
+```java
+Stream<Integer> stream = Stream.<Integer>of(1, 2, 3, 4);
+List<Integer> integerList = stream.collect(Collectors.toList());
+```
+
+* Stream -> ArrayList
+```java
+Stream<Integer> stream = Stream.<Integer>of(1, 2, 3, 4);
+List<Integer> integerArrayList = stream.collect(Collectors.toCollection(() -> new ArrayList<Integer>()));
+
+List<Integer> integerArrayList = stream.collect(Collectors.toCollection(ArrayList::new)); // alternative
 ```
 
 ### X -> Array
@@ -208,8 +222,9 @@ double[] doubleArray = floatingNumbers.stream().mapToDouble((x) -> x.doubleValue
 ```java
 Stream<Integer> stream = Stream.<Integer>of(1, 2, 3, 4);
 stream.toArray(); // ==> Object[4] {1, 2, 3, 4}
+
 Stream<Integer> stream = Stream.<Integer>of(1, 2, 3, 4);
-stream.toArray(Integer[]::new); // ==> Integer[4]{1, 2 , 3 4}
+stream.toArray(Integer[]::new); // ==> Integer[4]{1, 2, 3, 4}
 ```
 
 ### X -> Stream
