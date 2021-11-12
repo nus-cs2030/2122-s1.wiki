@@ -26,3 +26,21 @@ for instance:
 lz.flatMap(x -> Lazy.<T>of(x)).equals(lz);
 ```
 The instruction above should be true.
+### Associative Law
+In mathematical definitions, associative law is this:
+b = f(a)
+c = g(b)
+thus c = g(f(a))
+In computer science world, we can also apply this law.
+Assume we have this code:
+```
+Lazy.<T>of(14)
+    .flatMap(x -> f(x))
+    .flatMap(x -> g(x))
+    .get();
+```
+We can put (x -> x + 1) in to the second function.
+```
+Lazy.<T>flatMap(x -> f(x).flatMap(y -> g(y)));
+```
+The instruction above is equal to code above(above)
