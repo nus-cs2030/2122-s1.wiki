@@ -57,7 +57,7 @@
 
 <details>
 <summary><strong>Lecture 11 </strong> </summary>
-<a href="https://github.com/nus-cs2030/2122-s1/wiki/Monad">Monad</a>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Monad">Monad</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Functors-and-Monads-with-Category-Theory">Functors and Monads with Category Theory<br/>
 </details>
 
