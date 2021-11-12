@@ -13,3 +13,16 @@ static <T extends Comparable<T>> Lazy<T> of(Supplier<T> supplier) {
 ```
 Then we will use of method to discuss two different kinds of Identity Law: Left and Right
 #### Left Identity Law
+Definition: If we create a new monad and bind it to the function, the result should be the same as applying the function to the value.
+for instance:
+```
+Lazy.<T>of(x).flatMap(x -> f(x)).equals(f(x));
+```
+The instruction above should be true.
+#### Right Identity Law
+Definition: The result of binding a unit function to a monad should be the same as the creation of a new monad
+for instance:
+```
+lz.flatMap(x -> Lazy.<T>of(x)).equals(lz);
+```
+The instruction above should be true.
