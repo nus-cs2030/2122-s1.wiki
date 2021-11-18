@@ -22,6 +22,6 @@ sudo apt install ./openlogic-openjdk-11.0.8+10-linux-x64-deb.deb
 ## Steps (MacOS)
 
 ```
-brew tap AdoptOpenJDK/openjdk
-brew install --cask adoptopenjdk11
+brew tap homebrew/cask-versions
+brew install --cask temurin11
 ```
