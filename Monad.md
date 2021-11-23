@@ -44,3 +44,4 @@ We can put (x -> x + 1) in to the second function.
 Lazy.<T>flatMap(x -> f(x).flatMap(y -> g(y)));
 ```
 The instruction above is equal to code above(above)
+(if there are other things toward this part, please help to add, thanks)
