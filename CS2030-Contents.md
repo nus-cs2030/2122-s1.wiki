@@ -34,6 +34,7 @@
 <details>
 <summary><strong>Lecture 7 </strong> </summary>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Generic-Types--T">Generic Types T</a><br/>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Covariance-and-Contravariance">Covariance and Contravariance</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/HashMap">HashMap</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Raw-Types-with-Generic">Raw Types with Generic</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Lambda-expression">Lambda expression</a><br/>
