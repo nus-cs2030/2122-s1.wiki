@@ -8,7 +8,7 @@ There are two types of exceptions:
 * **Checked exceptions**: Checked exceptions are checked at compile-time. if a method is throwing a checked exception then it should handle the exception using try-catch block or it should declare the exception using throws keyword, otherwise the program will give a compilation error. ([Source](https://beginnersbook.com/2013/04/java-checked-unchecked-exceptions-with-examples/))
 * **Unchecked exceptions**: Exceptions that are checked at runtime (Some examples of unchecked exceptions are NullPointerException, IllegalArgumentException, and SecurityException)
 *  ArithmeticException is a unchecked exception. For instance, the class 'Example' shown below compiles, but the exception is thrown when it is run.
-```
+```java
 //source: https://beginnersbook.com/2013/04/java-checked-unchecked-exceptions-with-examples/
 
 class Example {  
@@ -25,7 +25,7 @@ class Example {
 
 ### Throwing an exception
 One way to handle an exception is to throw it. In the example below, using the throwing of exceptions, we can pinpoint what went wrong in the inputs such as if the argument was null.
-```
+```java
 static <K> Logger<K> of(K newValue) {
         K value = Optional.ofNullable(newValue).orElseThrow(() -> new IllegalArgumentException("argument cannot be null"));
         if (newValue instanceof Logger ) {
@@ -37,7 +37,7 @@ static <K> Logger<K> of(K newValue) {
 ### Try-Catch Blocks
 Another way to handle is using try and catch blocks.
 
-```
+```java
 //source: https://www.baeldung.com/java-exceptions
 
 public int getPlayerScore(String playerFile) {
@@ -66,7 +66,7 @@ Another example: NoSuchElementException has a subclass InputMismatchException so
 
 It is also possible to create your own exceptions by creating a class that extends from an exception
 
-```
+```java
 //source: https://www.baeldung.com/java-exceptions
 
 public class IncorrectFileNameException extends Exception { 
@@ -95,7 +95,7 @@ Assertions can be used to check if our assumptions during coding are correct. We
 
 Take note that to check for assertions when running code : you need to use java -ea Main / jshell - R -ea  
 
-```
+```java
 //source: https://www.geeksforgeeks.org/assertions-in-java/
      if ((x & 1) == 1)  
          {  }
