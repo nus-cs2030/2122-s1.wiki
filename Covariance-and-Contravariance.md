@@ -36,7 +36,7 @@ List<? super Integer> f1 = new ArrayList<Number>();   // Number is a superclass 
 List<? super Integer> f1 = new ArrayList<Object>();   // Object is a superclass of Integer
 Integer i = f1.get(0); //invalid because f1 could be pointing to a list of Number, which can include Doubles
 Number n = f1.get(0); //invalid because f1 could be pointing to a list of Objects, which can include Strings
-Object o = f1.get(0)l; // this is valid but redundant because every class is a subclass of Object
+Object o = f1.get(0); // this is valid but redundant because every class is a subclass of Object
 
 //putting is invalid because we cannot guarantee what kind of list f is actually pointing to due to the possibilities with "? extends Number"
 f.add(1) //valid because f could be a list of Integers, list of Numbers or Objects but they all are compatible with Integer  
