@@ -32,6 +32,11 @@
 </details>
 
 <details>
+<summary><strong>Lecture 6 </strong> </summary>
+<a href="https://github.com/nus-cs2030/2122-s1/wiki/Exceptions-and-Assertions">Error Handling</a>
+</details>
+
+<details>
 <summary><strong>Lecture 7 </strong> </summary>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Generic-Types--T">Generic Types T</a><br/>
 <a href="https://github.com/nus-cs2030/2122-s1/wiki/Covariance-and-Contravariance">Covariance and Contravariance</a><br/>
