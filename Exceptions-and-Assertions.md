@@ -1,4 +1,4 @@
-# Exception Handling
+# Error Handling
 
 We can exceptions to track reasons for failure of the program.
 
